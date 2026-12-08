@@ -15,3 +15,4 @@
 | Lab 1 | 静态页面与 API 数据采集 | [`lab01/`](lab01/) |
 | Lab 2 | 安居客房源采集与 MySQL 存储 | [`lab02/`](lab02/) |
 | Lab 3 | QQ邮箱采集（Playwright 扫码登录、滚动去重、正文入库） | [`lab03/`](lab03/) |
+| Lab 4 | 古诗词采集（Scrapy 列表→详情→CSV/JSON→MySQL） | [`lab04/`](lab04/) |
